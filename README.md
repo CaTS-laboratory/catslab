@@ -23,7 +23,7 @@ The challenge collection draws on [Schwarz’s modal logic course](https://www.u
 
 The tableau accepts up to 12 distinct atoms. The current limits are 24 worlds per branch and 1,600 rule steps. An exhausted limit leaves the result inconclusive. An open branch produces a countermodel checked against the input; a proof requires all branches to close. In 3D, the tree grows upward from the grid and keeps its spacing as it grows. Use **Pan**, zoom, or **Fit view** to move between local details and the full tableau.
 
-The static export lives in `cats-dist/` and contains the Cats Lab pages and assets. GitHub Actions tests and builds the site on pushes to `main`, then publishes that export to [GitHub Pages](https://cats-laboratory.github.io/castlab/).
+The static export lives in `cats-dist/` and contains the Cats Lab pages and assets. GitHub Actions tests and builds the site on pushes to `main`, then publishes that export to [GitHub Pages](https://cats-laboratory.github.io/catslab/).
 
 Refresh the ORCID snapshot with `node scripts/sync-cats-orcid.mjs`. The importer omits known namesake records and fills author lines from Crossref where a DOI is available. The offline build lists works from 2024 onward that credit Thomas Macaulay Ferguson and at least one other person on the Cats Lab roster.
 
