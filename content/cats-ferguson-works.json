@@ -1,0 +1,880 @@
+{
+  "orcid": "0000-0002-6494-1833",
+  "refresh": "2026-12-04",
+  "works": [
+    {
+      "title": "Variable Sharing Properties and Their Discontents: Introduction to the Special Issue",
+      "year": 2026,
+      "month": 10,
+      "day": 14,
+      "venue": "Journal of Logic, Language and Information",
+      "type": "Journal article",
+      "link": "https://doi.org/10.1007/s10849-026-09486-8",
+      "authors": "Thomas M. Ferguson, Jitka Kadlečiková, Shay A. Logan, Shawn Standefer"
+    },
+    {
+      "title": "A Legg-Hutter Intelligence Measure for Continuous-Time Analog Agents and Environments",
+      "year": 2026,
+      "month": null,
+      "day": null,
+      "venue": "",
+      "type": "Book chapter",
+      "link": "https://doi.org/10.1007/978-3-032-33195-3_26",
+      "authors": "Timofey Tylik, Kyle J. Fuller, James T. Oswald, Thomas M. Ferguson, Selmer Bringsjord"
+    },
+    {
+      "title": "Analytic Implication and Equivalence in Truthmaker Semantics for Intuitionistic Logic",
+      "year": 2026,
+      "month": null,
+      "day": null,
+      "venue": "",
+      "type": "Book chapter",
+      "link": "https://doi.org/10.1007/978-3-032-14339-6_13",
+      "authors": "Vít Punčochář, Thomas Ferguson"
+    },
+    {
+      "title": "Contextual Entailment and Containment: A Ternary Approach to Information and Topic Inclusion",
+      "year": 2026,
+      "month": null,
+      "day": null,
+      "venue": "ERKENNTNIS",
+      "type": "Journal article",
+      "link": "https://doi.org/10.1007/s10670-025-00978-w",
+      "authors": "Pietro Vigiani, Thomas Macaulay Ferguson"
+    },
+    {
+      "title": "On the Arrowian Impossibility of Machine Intelligence Measures",
+      "year": 2026,
+      "month": null,
+      "day": null,
+      "venue": "",
+      "type": "Book chapter",
+      "link": "https://doi.org/10.1007/978-3-032-00800-8_3",
+      "authors": "James T. Oswald, Thomas M. Ferguson, Selmer Bringsjord"
+    },
+    {
+      "title": "Resource-Relativized Legg-Hutter Intelligence",
+      "year": 2026,
+      "month": null,
+      "day": null,
+      "venue": "",
+      "type": "Book chapter",
+      "link": "https://doi.org/10.1007/978-3-032-00686-8_15",
+      "authors": "Kyle J. Fuller, Deacon R. Sawyer, James T. Oswald, Thomas M. Ferguson"
+    },
+    {
+      "title": "Tableaux for Epistemic Gödel Logic",
+      "year": 2026,
+      "month": null,
+      "day": null,
+      "venue": "",
+      "type": "Book chapter",
+      "link": "https://doi.org/10.1007/978-3-032-13562-9_17",
+      "authors": "Marta Bílková, Thomas Ferguson, Daniil Kozhemiachenko"
+    },
+    {
+      "title": "TOPICS, NON-UNIFORM SUBSTITUTIONS, AND VARIABLE SHARING",
+      "year": 2025,
+      "month": 12,
+      "day": null,
+      "venue": "The Review of Symbolic Logic",
+      "type": "Journal article",
+      "link": "https://doi.org/10.1017/s1755020325100725",
+      "authors": "SHAWN STANDEFER, SHAY LOGAN, THOMAS FERGUSON"
+    },
+    {
+      "title": "Towards a feminist arithmetic",
+      "year": 2025,
+      "month": 10,
+      "day": 16,
+      "venue": "Synthese",
+      "type": "Journal article",
+      "link": "https://doi.org/10.1007/s11229-025-05299-7",
+      "authors": "Thomas M. Ferguson, Jitka Kadlečíková, Monique Whitaker"
+    },
+    {
+      "title": "$\\gamma $ -ADMISSIBILITY IN FIRST-ORDER RELEVANT LOGICS: PROOF USING NORMAL MODELS IN THE MARES–GOLDBLATT SETTING",
+      "year": 2025,
+      "month": 6,
+      "day": null,
+      "venue": "The Review of Symbolic Logic",
+      "type": "Journal article",
+      "link": "https://doi.org/10.1017/s1755020324000261",
+      "authors": "NICHOLAS FERENZ, THOMAS MACAULAY FERGUSON"
+    },
+    {
+      "title": "<i>γ</i>-ADMISSIBILITY IN FIRST-ORDER MODAL RELEVANT LOGICS: METHOD OF NORMAL MODELS",
+      "year": 2025,
+      "month": null,
+      "day": null,
+      "venue": "JOURNAL OF APPLIED LOGICS-IFCOLOG JOURNAL OF LOGICS AND THEIR APPLICATIONS",
+      "type": "Journal article",
+      "link": ""
+    },
+    {
+      "title": "A Logic-Driven Framework for Home Health Monitoring Using the Matter Protocol and Epistemic Reasoning",
+      "year": 2025,
+      "month": null,
+      "day": null,
+      "venue": "2025 IEEE INTERNATIONAL CONFERENCE ON SMART INTERNET OF THINGS, SMARTIOT",
+      "type": "Journal article",
+      "link": "https://doi.org/10.1109/smartiot66867.2025.00042",
+      "authors": "Viane Matsibekker, Gwendolyn Morgan, James T. Oswald, Thomas M. Ferguson"
+    },
+    {
+      "title": "A Modal Logic of Optimality",
+      "year": 2025,
+      "month": null,
+      "day": null,
+      "venue": "Proceedings of the Aaai Conference on Artificial Intelligence",
+      "type": "Conference paper",
+      "link": "https://doi.org/10.1609/aaai.v39i28.35286",
+      "authors": "James T. Oswald, Brandon Rozek, Thomas Macaulay Ferguson, Selmer Bringsjord"
+    },
+    {
+      "title": "A Modal Logic of Optimality (Student Abstract)",
+      "year": 2025,
+      "month": null,
+      "day": null,
+      "venue": "THIRTY-NINTH AAAI CONFERENCE ON ARTIFICIAL INTELLIGENCE, AAAI-25, VOL 39 NO 28",
+      "type": "Journal article",
+      "link": ""
+    },
+    {
+      "title": "A Topic-Theoretic Perspective on Variable-Sharing (from the Black Sheep of the Family)",
+      "year": 2025,
+      "month": null,
+      "day": null,
+      "venue": "Trends in Logic",
+      "type": "Book chapter",
+      "link": "https://doi.org/10.1007/978-3-031-69940-5_3",
+      "authors": "Thomas M. Ferguson"
+    },
+    {
+      "title": "Consistency-Sensitive Epistemic Modalities in Information-Based Semantics",
+      "year": 2025,
+      "month": null,
+      "day": null,
+      "venue": "STUDIA LOGICA",
+      "type": "Journal article",
+      "link": "https://doi.org/10.1007/s11225-024-10115-3",
+      "authors": "Vít Punčochář, Marta Bílková, Sena Bozdag, Thomas M. Ferguson"
+    },
+    {
+      "title": "Implying and Containing in Truthmaker Semantics",
+      "year": 2025,
+      "month": null,
+      "day": null,
+      "venue": "Trends in Logic",
+      "type": "Book chapter",
+      "link": "https://doi.org/10.1007/978-3-031-69940-5_9",
+      "authors": "Vít Punčochář, Thomas M. Ferguson"
+    },
+    {
+      "title": "Inquisitive split and structural completeness",
+      "year": 2025,
+      "month": null,
+      "day": null,
+      "venue": "MATHEMATICAL STRUCTURES IN COMPUTER SCIENCE",
+      "type": "Journal article",
+      "link": "https://doi.org/10.1017/s0960129525000118",
+      "authors": "Thomas Ferguson, Vít Punčochář"
+    },
+    {
+      "title": "Modal Logic for Reasoning About Uncertainty and Confusion",
+      "year": 2025,
+      "month": null,
+      "day": null,
+      "venue": "ELECTRONIC PROCEEDINGS IN THEORETICAL COMPUTER SCIENCE",
+      "type": "Journal article",
+      "link": "https://doi.org/10.4204/eptcs.437.20",
+      "authors": "Marta Bílková, Thomas M. Ferguson, Daniil Kozhemiachenko"
+    },
+    {
+      "title": "Sound and Complete Neurosymbolic Reasoning with LLM-Grounded Interpretations",
+      "year": 2025,
+      "month": null,
+      "day": null,
+      "venue": "CONFERENCE ON NEUROSYMBOLIC LEARNING AND REASONING",
+      "type": "Journal article",
+      "link": ""
+    },
+    {
+      "title": "Topic Transparency and Variable Sharing in Weak Relevant Logics",
+      "year": 2025,
+      "month": null,
+      "day": null,
+      "venue": "ERKENNTNIS",
+      "type": "Journal article",
+      "link": "https://doi.org/10.1007/s10670-023-00748-6",
+      "authors": "Thomas Macaulay Ferguson, Shay Allen Logan"
+    },
+    {
+      "title": "Care-theoretic semantics",
+      "year": 2024,
+      "month": 10,
+      "day": 21,
+      "venue": "Journal of Logic and Computation",
+      "type": "Journal article",
+      "link": "https://doi.org/10.1093/logcom/exae070",
+      "authors": "Thomas Macaulay Ferguson, Jitka Kadlečíková"
+    },
+    {
+      "title": "A Gödel-Dugundji-style theorem for the minimal structural logic",
+      "year": 2024,
+      "month": 8,
+      "day": 27,
+      "venue": "Journal of Logic and Computation",
+      "type": "Journal article",
+      "link": "https://doi.org/10.1093/logcom/exae045",
+      "authors": "Pawel Pawlowski, Thomas M Ferguson, Ethan Gertler"
+    },
+    {
+      "title": "Counterexample Sufficiency in Modifications to Strict-Tolerant Logics",
+      "year": 2024,
+      "month": 5,
+      "day": 28,
+      "venue": "",
+      "type": "Conference paper",
+      "link": "https://doi.org/10.1109/ismvl60454.2024.00025",
+      "authors": "Jitka Kadlečiková, Thomas M. Ferguson"
+    },
+    {
+      "title": "A Universal Intelligence Measure for Arithmetical Uncomputable Environments",
+      "year": 2024,
+      "month": null,
+      "day": null,
+      "venue": "Lecture Notes in Computer Science Including Subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics",
+      "type": "Conference paper",
+      "link": "https://doi.org/10.1007/978-3-031-65572-2_15",
+      "authors": "James T. Oswald, Thomas M. Ferguson, Selmer Bringsjord"
+    },
+    {
+      "title": "Executability and Connexivity in an Interpretation of Griss",
+      "year": 2024,
+      "month": null,
+      "day": null,
+      "venue": "STUDIA LOGICA",
+      "type": "Journal article",
+      "link": "https://doi.org/10.1007/s11225-023-10055-4",
+      "authors": "Thomas M. Ferguson"
+    },
+    {
+      "title": "Modeling C⁰ Family Logics for Artificial Intelligence: Doxastic-Temporal Logics for Reasoning About Goals",
+      "year": 2024,
+      "month": null,
+      "day": null,
+      "venue": "KUNSTLICHE INTELLIGENZ",
+      "type": "Journal article",
+      "link": "https://doi.org/10.1007/s13218-024-00848-7",
+      "authors": "James T. Oswald, Brandon Rozek, Thomas M. Ferguson"
+    },
+    {
+      "title": "SUBJECT-MATTER AND INTENSIONAL OPERATORS III: STATE-SENSITIVE SUBJECT-MATTER AND TOPIC SUFFICIENCY",
+      "year": 2024,
+      "month": null,
+      "day": null,
+      "venue": "REVIEW OF SYMBOLIC LOGIC",
+      "type": "Journal article",
+      "link": "https://doi.org/10.1017/s1755020323000230",
+      "authors": "THOMAS MACAULAY FERGUSON"
+    },
+    {
+      "title": "From Excluded Middle to Homogenization in Plumwood’s Feminist Critique of Logic",
+      "year": 2023,
+      "month": 7,
+      "day": 13,
+      "venue": "The Australasian Journal of Logic",
+      "type": "Journal article",
+      "link": "https://doi.org/10.26686/ajl.v29i2.8288",
+      "authors": "Thomas Macaulay Ferguson"
+    },
+    {
+      "title": "Subject-matter and intensional operators I: conditional-agnostic analytic implication",
+      "year": 2023,
+      "month": 7,
+      "day": null,
+      "venue": "Philosophical Studies",
+      "type": "Journal article",
+      "link": "https://doi.org/10.1007/s11098-023-01952-4",
+      "authors": "Thomas Macaulay Ferguson"
+    },
+    {
+      "title": "Monstrous Content and the Bounds of Discourse",
+      "year": 2023,
+      "month": 2,
+      "day": null,
+      "venue": "Journal of Philosophical Logic",
+      "type": "Journal article",
+      "link": "https://doi.org/10.1007/s10992-022-09666-4",
+      "authors": "Thomas Macaulay Ferguson"
+    },
+    {
+      "title": "FROM EXCLUDED MIDDLE TO HOMOGENIZATION IN PLUMWOOD'S FEMINIST CRITIQUE OF LOGIC",
+      "year": 2023,
+      "month": null,
+      "day": null,
+      "venue": "AUSTRALASIAN JOURNAL OF LOGIC",
+      "type": "Journal article",
+      "link": ""
+    },
+    {
+      "title": "Negation in Negationless Intuitionistic Mathematics",
+      "year": 2023,
+      "month": null,
+      "day": null,
+      "venue": "PHILOSOPHIA MATHEMATICA",
+      "type": "Journal article",
+      "link": "https://doi.org/10.1093/philmat/nkac026",
+      "authors": "Thomas Macaulay Ferguson"
+    },
+    {
+      "title": "Structural Completeness and Superintuitionistic Inquisitive Logics",
+      "year": 2023,
+      "month": null,
+      "day": null,
+      "venue": "Logic, Language, Information, and Computation",
+      "type": "Book chapter",
+      "link": "https://doi.org/10.1007/978-3-031-39784-4_12",
+      "authors": "Thomas Ferguson, Vít Punčochář"
+    },
+    {
+      "title": "Subject-Matter and Intensional Operators II: Applications to the Theory of Topic-Sensitive Intentional Modals",
+      "year": 2023,
+      "month": null,
+      "day": null,
+      "venue": "JOURNAL OF PHILOSOPHICAL LOGIC",
+      "type": "Journal article",
+      "link": "https://doi.org/10.1007/s10992-023-09722-7",
+      "authors": "Thomas Macaulay Ferguson"
+    },
+    {
+      "title": "Topic-Theoretic Extensions of Analytic Implication",
+      "year": 2023,
+      "month": null,
+      "day": null,
+      "venue": "NOTRE DAME JOURNAL OF FORMAL LOGIC",
+      "type": "Journal article",
+      "link": "https://doi.org/10.1215/00294527-2023-0019",
+      "authors": "Thomas Macaulay Ferguson"
+    },
+    {
+      "title": "Non-Deterministic Many-Valued Modal Logic",
+      "year": 2022,
+      "month": null,
+      "day": null,
+      "venue": "Proceedings of The International Symposium on Multiple-Valued Logic",
+      "type": "Conference paper",
+      "link": "https://doi.org/10.1109/ismvl52857.2022.00023",
+      "authors": "Thomas Macaulay Ferguson"
+    },
+    {
+      "title": "Deep ST",
+      "year": 2021,
+      "month": 11,
+      "day": 20,
+      "venue": "Journal of Philosophical Logic",
+      "type": "Journal article",
+      "link": "https://doi.org/10.1007/s10992-021-09630-8",
+      "authors": "Thomas M. Ferguson, Elisángela Ramírez-Cámara"
+    },
+    {
+      "title": "Episodes in Model-Theoretic Xenology: Rationals as Positive Integers in R#",
+      "year": 2021,
+      "month": 7,
+      "day": 21,
+      "venue": "The Australasian Journal of Logic",
+      "type": "Journal article",
+      "link": "https://doi.org/10.26686/ajl.v18i5.6919",
+      "authors": "Thomas Macaulay Ferguson, Elisangela Ramirez-Camara"
+    },
+    {
+      "title": "Introduction",
+      "year": 2021,
+      "month": 7,
+      "day": 21,
+      "venue": "The Australasian Journal of Logic",
+      "type": "Journal article",
+      "link": "https://doi.org/10.26686/ajl.v18i5.6901",
+      "authors": "Thomas Macaulay Ferguson, Graham Priest"
+    },
+    {
+      "title": "EPISODES IN MODEL-THEORETIC XENOLOGY: RATIONALS AS POSITIVE INTEGERS IN R<SUP>#</SUP>",
+      "year": 2021,
+      "month": null,
+      "day": null,
+      "venue": "AUSTRALASIAN JOURNAL OF LOGIC",
+      "type": "Journal article",
+      "link": ""
+    },
+    {
+      "title": "Meaningless divisions",
+      "year": 2021,
+      "month": null,
+      "day": null,
+      "venue": "Notre Dame Journal of Formal Logic",
+      "type": "Journal article",
+      "link": "https://doi.org/10.1215/00294527-2021-0022",
+      "authors": "Damian Szmuc, Thomas Macaulay Ferguson"
+    },
+    {
+      "title": "MEYER'S RELEVANT ARITHMETIC: INTRODUCTION TO THE SPECIAL ISSUE",
+      "year": 2021,
+      "month": null,
+      "day": null,
+      "venue": "AUSTRALASIAN JOURNAL OF LOGIC",
+      "type": "Journal article",
+      "link": ""
+    },
+    {
+      "title": "Modeling Intentional States with Subsystems of ALC",
+      "year": 2021,
+      "month": null,
+      "day": null,
+      "venue": "CEUR Workshop Proceedings",
+      "type": "Conference paper",
+      "link": ""
+    },
+    {
+      "title": "ROBERT MEYER'S PUBLICATIONS ON RELEVANT ARITHMETIC",
+      "year": 2021,
+      "month": null,
+      "day": null,
+      "venue": "AUSTRALASIAN JOURNAL OF LOGIC",
+      "type": "Journal article",
+      "link": ""
+    },
+    {
+      "title": "SECRECY, CONTENT, AND QUANTIFICATION",
+      "year": 2021,
+      "month": null,
+      "day": null,
+      "venue": "ANALISIS FILOSOFICO",
+      "type": "Journal article",
+      "link": "https://doi.org/10.36446/af.2021.457",
+      "authors": "Thomas Macaulay Ferguson"
+    },
+    {
+      "title": "Tableaux and Restricted Quantification for Systems Related to Weak Kleene Logic",
+      "year": 2021,
+      "month": null,
+      "day": null,
+      "venue": "AUTOMATED REASONING WITH ANALYTIC TABLEAUX AND RELATED METHODS, TABLEAUX 2021",
+      "type": "Journal article",
+      "link": "https://doi.org/10.1007/978-3-030-86059-2_1",
+      "authors": "Thomas Macaulay Ferguson"
+    },
+    {
+      "title": "The Subject-Matter of Intensional Conditionals",
+      "year": 2021,
+      "month": null,
+      "day": null,
+      "venue": "Dvenadt︠s︡atye Smirnovskie chtenii︠a︡ po logike",
+      "type": "Conference paper",
+      "link": ""
+    },
+    {
+      "title": "Explicit analyses of proof/refutation interaction for constructible falsity and Heyting-Brouwer logic",
+      "year": 2020,
+      "month": null,
+      "day": null,
+      "venue": "JOURNAL OF LOGIC AND COMPUTATION",
+      "type": "Journal article",
+      "link": "https://doi.org/10.1093/logcom/exaa047",
+      "authors": "Thomas Macaulay Ferguson"
+    },
+    {
+      "title": "The Keisler-Shelah theorem for QmbC through semantical atomization",
+      "year": 2020,
+      "month": null,
+      "day": null,
+      "venue": "LOGIC JOURNAL OF THE IGPL",
+      "type": "Journal article",
+      "link": "https://doi.org/10.1093/jigpal/jzy067",
+      "authors": "Thomas Macaulay Ferguson"
+    },
+    {
+      "title": "Graham Priest on Dialetheism and Paraconsistency",
+      "year": 2019,
+      "month": null,
+      "day": null,
+      "venue": "Outstanding Contributions to Logic",
+      "type": "Book",
+      "link": "https://doi.org/10.1007/978-3-030-25365-3",
+      "authors": "Can Başkent, Thomas Macaulay Ferguson (eds.)"
+    },
+    {
+      "title": "INCONSISTENT MODELS (AND INFINITE MODELS) FOR ARITHMETICS WITH CONSTRUCTIBLE FALSITY",
+      "year": 2019,
+      "month": null,
+      "day": null,
+      "venue": "LOGIC AND LOGICAL PHILOSOPHY",
+      "type": "Journal article",
+      "link": "https://doi.org/10.12775/llp.2018.011",
+      "authors": "Thomas Macaulay Ferguson"
+    },
+    {
+      "title": "Introduction to graham priest on dialetheism and paraconsistency",
+      "year": 2019,
+      "month": null,
+      "day": null,
+      "venue": "Outstanding Contributions to Logic",
+      "type": "Book chapter",
+      "link": "https://doi.org/10.1007/978-3-030-25365-3_1",
+      "authors": "Thomas Macaulay Ferguson, Can Başkent"
+    },
+    {
+      "title": "Logics based on linear orders of contaminating values",
+      "year": 2019,
+      "month": null,
+      "day": null,
+      "venue": "JOURNAL OF LOGIC AND COMPUTATION",
+      "type": "Journal article",
+      "link": "https://doi.org/10.1093/logcom/exz009",
+      "authors": "Roberto Ciuni, Thomas Macaulay Ferguson, Damian Szmuc"
+    },
+    {
+      "title": "Modeling the Interaction of Computer Errors by Four-Valued Contaminating Logics",
+      "year": 2019,
+      "month": null,
+      "day": null,
+      "venue": "LOGIC, LANGUAGE, INFORMATION, AND COMPUTATION (WOLLIC 2019)",
+      "type": "Journal article",
+      "link": "https://doi.org/10.1007/978-3-662-59533-6_8",
+      "authors": "Roberto Ciuni, Thomas Macaulay Ferguson, Damian Szmuc"
+    },
+    {
+      "title": "The Keisler-Shelah theorem for QmbC through semantical atomization (vol 27, jzy067, 2018)",
+      "year": 2019,
+      "month": null,
+      "day": null,
+      "venue": "LOGIC JOURNAL OF THE IGPL",
+      "type": "Journal article",
+      "link": "https://doi.org/10.1093/jigpal/jzz024",
+      "authors": "Thomas Macaulay Ferguson"
+    },
+    {
+      "title": "Variations on the collapsing lemma",
+      "year": 2019,
+      "month": null,
+      "day": null,
+      "venue": "Outstanding Contributions to Logic",
+      "type": "Book chapter",
+      "link": "https://doi.org/10.1007/978-3-030-25365-3_13",
+      "authors": "Thomas Macaulay Ferguson"
+    },
+    {
+      "title": "A Godel-Artemov-Style Analysis of Constructible Falsity",
+      "year": 2018,
+      "month": null,
+      "day": null,
+      "venue": "LOGICAL FOUNDATIONS OF COMPUTER SCIENCE (LFCS 2018)",
+      "type": "Journal article",
+      "link": "https://doi.org/10.1007/978-3-319-72056-2_10",
+      "authors": "Thomas Macaulay Ferguson"
+    },
+    {
+      "title": "Axiom (cc)0 and verifiability in two extracanonical logics of formal inconsistency",
+      "year": 2018,
+      "month": null,
+      "day": null,
+      "venue": "Principia",
+      "type": "Conference paper",
+      "link": "https://doi.org/10.5007/1808-1711.2018v22n1p113",
+      "authors": "Thomas Macaulay Ferguson"
+    },
+    {
+      "title": "Parity, Relevance, and Gentle Explosiveness in the Context of Sylvan's Mate Function",
+      "year": 2018,
+      "month": null,
+      "day": null,
+      "venue": "AUSTRALASIAN JOURNAL OF LOGIC",
+      "type": "Journal article",
+      "link": ""
+    },
+    {
+      "title": "Relevant Logics Obeying Component Homogeneity",
+      "year": 2018,
+      "month": null,
+      "day": null,
+      "venue": "AUSTRALASIAN JOURNAL OF LOGIC",
+      "type": "Journal article",
+      "link": ""
+    },
+    {
+      "title": "A Computational Interpretation of Conceptivism",
+      "year": 2017,
+      "month": null,
+      "day": null,
+      "venue": "MEANING AND PROSCRIPTION IN FORMAL LOGIC: VARIATIONS ON THE PROPOSITIONAL LOGIC OF WILLIAM T. PARRY",
+      "type": "Journal article",
+      "link": "https://doi.org/10.1007/978-3-319-70821-8_4",
+      "authors": "Thomas Macaulay Ferguson"
+    },
+    {
+      "title": "Correia Semantics Revisited",
+      "year": 2017,
+      "month": null,
+      "day": null,
+      "venue": "MEANING AND PROSCRIPTION IN FORMAL LOGIC: VARIATIONS ON THE PROPOSITIONAL LOGIC OF WILLIAM T. PARRY",
+      "type": "Journal article",
+      "link": "https://doi.org/10.1007/978-3-319-70821-8_7",
+      "authors": "Thomas Macaulay Ferguson"
+    },
+    {
+      "title": "Cut-Down Operations on Multilattices",
+      "year": 2017,
+      "month": null,
+      "day": null,
+      "venue": "MEANING AND PROSCRIPTION IN FORMAL LOGIC: VARIATIONS ON THE PROPOSITIONAL LOGIC OF WILLIAM T. PARRY",
+      "type": "Journal article",
+      "link": "https://doi.org/10.1007/978-3-319-70821-8_6",
+      "authors": "Thomas Macaulay Ferguson"
+    },
+    {
+      "title": "Dunn-Priest Quotients of Many-Valued Structures",
+      "year": 2017,
+      "month": null,
+      "day": null,
+      "venue": "NOTRE DAME JOURNAL OF FORMAL LOGIC",
+      "type": "Journal article",
+      "link": "https://doi.org/10.1215/00294527-3838853",
+      "authors": "Thomas Macaulay Ferguson"
+    },
+    {
+      "title": "Faulty Belnap Computers and Subsystems of E<sub>fde</sub>",
+      "year": 2017,
+      "month": null,
+      "day": null,
+      "venue": "MEANING AND PROSCRIPTION IN FORMAL LOGIC: VARIATIONS ON THE PROPOSITIONAL LOGIC OF WILLIAM T. PARRY",
+      "type": "Journal article",
+      "link": "https://doi.org/10.1007/978-3-319-70821-8_5",
+      "authors": "Thomas Macaulay Ferguson"
+    },
+    {
+      "title": "Introduction: The Proscriptive Principle",
+      "year": 2017,
+      "month": null,
+      "day": null,
+      "venue": "MEANING AND PROSCRIPTION IN FORMAL LOGIC: VARIATIONS ON THE PROPOSITIONAL LOGIC OF WILLIAM T. PARRY",
+      "type": "Journal article",
+      "link": "https://doi.org/10.1007/978-3-319-70821-8_1",
+      "authors": "Thomas Macaulay Ferguson"
+    },
+    {
+      "title": "Meaning and Proscription in Formal Logic Variations on the Propositional Logic of William T. Parry Concluding Remarks",
+      "year": 2017,
+      "month": null,
+      "day": null,
+      "venue": "MEANING AND PROSCRIPTION IN FORMAL LOGIC: VARIATIONS ON THE PROPOSITIONAL LOGIC OF WILLIAM T. PARRY",
+      "type": "Journal article",
+      "link": "https://doi.org/10.1007/978-3-319-70821-8_8",
+      "authors": "Thomas Macaulay Ferguson"
+    },
+    {
+      "title": "Meaning and Proscription in Formal Logic Variations on the Propositional Logic of William T. Parry Preface",
+      "year": 2017,
+      "month": null,
+      "day": null,
+      "venue": "MEANING AND PROSCRIPTION IN FORMAL LOGIC: VARIATIONS ON THE PROPOSITIONAL LOGIC OF WILLIAM T. PARRY",
+      "type": "Journal article",
+      "link": ""
+    },
+    {
+      "title": "Meaning and Proscription in Formal Logic: Variations on the Propositional Logic of William T. Parry",
+      "year": 2017,
+      "month": null,
+      "day": null,
+      "venue": "MEANING AND PROSCRIPTION IN FORMAL LOGIC: VARIATIONS ON THE PROPOSITIONAL LOGIC OF WILLIAM T. PARRY",
+      "type": "Journal article",
+      "link": "https://doi.org/10.1007/978-3-319-70821-8",
+      "authors": "Thomas Macaulay Ferguson"
+    },
+    {
+      "title": "Metaphysical Considerations on State Space Semantics",
+      "year": 2017,
+      "month": null,
+      "day": null,
+      "venue": "MEANING AND PROSCRIPTION IN FORMAL LOGIC: VARIATIONS ON THE PROPOSITIONAL LOGIC OF WILLIAM T. PARRY",
+      "type": "Journal article",
+      "link": "https://doi.org/10.1007/978-3-319-70821-8_3",
+      "authors": "Thomas Macaulay Ferguson"
+    },
+    {
+      "title": "Nonsense and Proscription",
+      "year": 2017,
+      "month": null,
+      "day": null,
+      "venue": "MEANING AND PROSCRIPTION IN FORMAL LOGIC: VARIATIONS ON THE PROPOSITIONAL LOGIC OF WILLIAM T. PARRY",
+      "type": "Journal article",
+      "link": "https://doi.org/10.1007/978-3-319-70821-8_2",
+      "authors": "Thomas Macaulay Ferguson"
+    },
+    {
+      "title": "Preface",
+      "year": 2017,
+      "month": null,
+      "day": null,
+      "venue": "Trends in Logic",
+      "type": "Book",
+      "link": ""
+    },
+    {
+      "title": "Rivals to Belnap-Dunn Logic on Interlaced Trilattices",
+      "year": 2017,
+      "month": null,
+      "day": null,
+      "venue": "STUDIA LOGICA",
+      "type": "Journal article",
+      "link": "https://doi.org/10.1007/s11225-016-9695-7",
+      "authors": "Thomas M. Ferguson"
+    },
+    {
+      "title": "A Dictionary of Logic",
+      "year": 2016,
+      "month": null,
+      "day": null,
+      "venue": "Oxford Reference",
+      "type": "Book",
+      "link": "https://doi.org/10.1093/acref/9780191816802.001.0001",
+      "authors": "Thomas Macaulay Ferguson, Graham Priest"
+    },
+    {
+      "title": "Correia Semantics Revisited",
+      "year": 2016,
+      "month": null,
+      "day": null,
+      "venue": "STUDIA LOGICA",
+      "type": "Journal article",
+      "link": "https://doi.org/10.1007/s11225-015-9631-2",
+      "authors": "Thomas Macaulay Ferguson"
+    },
+    {
+      "title": "Faulty Belnap computers and subsystems of FDE",
+      "year": 2016,
+      "month": null,
+      "day": null,
+      "venue": "JOURNAL OF LOGIC AND COMPUTATION",
+      "type": "Journal article",
+      "link": "https://doi.org/10.1093/logcom/exu048",
+      "authors": "Thomas Macaulay Ferguson"
+    },
+    {
+      "title": "Logics and Falsifications. A New Perspective on Constructivist Semantics",
+      "year": 2016,
+      "month": null,
+      "day": null,
+      "venue": "DIALECTICA",
+      "type": "Journal article",
+      "link": "https://doi.org/10.1111/1746-8361.12130",
+      "authors": "Thomas Macaulay Ferguson"
+    },
+    {
+      "title": "ON ARITHMETIC FORMULATED CONNEXIVELY",
+      "year": 2016,
+      "month": null,
+      "day": null,
+      "venue": "JOURNAL OF APPLIED LOGICS-IFCOLOG JOURNAL OF LOGICS AND THEIR APPLICATIONS",
+      "type": "Journal article",
+      "link": ""
+    },
+    {
+      "title": "Remarks on Ontological Dependence in Set Theory",
+      "year": 2016,
+      "month": null,
+      "day": null,
+      "venue": "AUSTRALASIAN JOURNAL OF LOGIC",
+      "type": "Journal article",
+      "link": ""
+    },
+    {
+      "title": "THE TENACITY OF CONNEXIVE LOGIC: PREFACE TO THE SPECIAL ISSUE",
+      "year": 2016,
+      "month": null,
+      "day": null,
+      "venue": "JOURNAL OF APPLIED LOGICS-IFCOLOG JOURNAL OF LOGICS AND THEIR APPLICATIONS",
+      "type": "Journal article",
+      "link": ""
+    },
+    {
+      "title": "Cut-Down Operations on Bilattices",
+      "year": 2015,
+      "month": null,
+      "day": null,
+      "venue": "2015 IEEE 45TH INTERNATIONAL SYMPOSIUM ON MULTIPLE-VALUED LOGIC",
+      "type": "Journal article",
+      "link": "https://doi.org/10.1109/ismvl.2015.14",
+      "authors": "Thomas Macaulay Ferguson"
+    },
+    {
+      "title": "Logics of Nonsense and Parry Systems",
+      "year": 2015,
+      "month": null,
+      "day": null,
+      "venue": "JOURNAL OF PHILOSOPHICAL LOGIC",
+      "type": "Journal article",
+      "link": "https://doi.org/10.1007/s10992-014-9321-y",
+      "authors": "Thomas Macaulay Ferguson"
+    },
+    {
+      "title": "Two paradoxes of semantic information",
+      "year": 2015,
+      "month": null,
+      "day": null,
+      "venue": "SYNTHESE",
+      "type": "Journal article",
+      "link": "https://doi.org/10.1007/s11229-015-0717-1",
+      "authors": "Thomas Macaulay Ferguson"
+    },
+    {
+      "title": "A computational interpretation of conceptivism",
+      "year": 2014,
+      "month": 10,
+      "day": 2,
+      "venue": "Journal of Applied Non-Classical Logics",
+      "type": "Journal article",
+      "link": "https://doi.org/10.1080/11663081.2014.980116",
+      "authors": "T.M. Ferguson"
+    },
+    {
+      "title": "Extensions of Priest-da Costa Logic",
+      "year": 2014,
+      "month": null,
+      "day": null,
+      "venue": "STUDIA LOGICA",
+      "type": "Journal article",
+      "link": "https://doi.org/10.1007/s11225-013-9469-4",
+      "authors": "Thomas Macaulay Ferguson"
+    },
+    {
+      "title": "Lukasiewicz Negation and Many-Valued Extensions of Constructive Logics",
+      "year": 2014,
+      "month": null,
+      "day": null,
+      "venue": "2014 IEEE 44TH INTERNATIONAL SYMPOSIUM ON MULTIPLE-VALUED LOGIC (ISMVL 2014)",
+      "type": "Journal article",
+      "link": "https://doi.org/10.1109/ismvl.2014.29",
+      "authors": "Thomas Macaulay Ferguson"
+    },
+    {
+      "title": "On Non-Deterministic Quantification",
+      "year": 2014,
+      "month": null,
+      "day": null,
+      "venue": "LOGICA UNIVERSALIS",
+      "type": "Journal article",
+      "link": "https://doi.org/10.1007/s11787-014-0100-x",
+      "authors": "Thomas Macaulay Ferguson"
+    },
+    {
+      "title": "Notes on the Model Theory of DeMorgan Logics",
+      "year": 2012,
+      "month": null,
+      "day": null,
+      "venue": "NOTRE DAME JOURNAL OF FORMAL LOGIC",
+      "type": "Journal article",
+      "link": "https://doi.org/10.1215/00294527-1626554",
+      "authors": "Thomas Macaulay Ferguson"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "cats-lab-website",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build-cats.mjs",
+    "start": "node scripts/dev-cats.mjs",
+    "preview": "npm run dev",
+    "test": "node --test tests/*.test.mjs tests/cats/*.test.mjs",
+    "build:cats": "node scripts/build-cats.mjs",
+    "test:cats": "node --test tests/cats/*.test.mjs",
+    "dev": "node scripts/dev-cats.mjs"
+  }
+}
