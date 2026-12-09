@@ -85,7 +85,7 @@ async function switchView(view){
  if(!scene&&!building3d){
   building3d=true;
   try{
-   const {makeScene}=await import('./scene.js');
+   const {makeScene}=await import('./scene.js'+new URL(import.meta.url).search);
    if(openView!=='3d')return;
    scene=makeScene(stage,inspect,holdTourCamera,{tableau:true});rendered3d=0;
   }catch{
@@ -332,7 +332,7 @@ $('pan-view').onclick=()=>{
  const on=$('pan-view').getAttribute('aria-pressed')!=='true';
  $('pan-view').setAttribute('aria-pressed',String(on));scene?.setPanMode(on);
 };
-$('reset-view').onclick=()=>{holdTourCamera();scene?.resetView();};$('zoom-in').onclick=()=>scene?.zoomBy(1.25);$('zoom-out').onclick=()=>scene?.zoomBy(.8);
+$('reset-view').onclick=()=>{holdTourCamera();$('pan-view').setAttribute('aria-pressed','false');scene?.setPanMode(false);scene?.resetView();};$('zoom-in').onclick=()=>scene?.zoomBy(1.25);$('zoom-out').onclick=()=>scene?.zoomBy(.8);
 const params=new URL(location.href).searchParams;
 const desktop=matchMedia('(min-width: 741px) and (hover: hover) and (pointer: fine)').matches;
 const tourOnLoad=desktop&&!reduce.matches&&!['challenge','formula','logic','frame'].some(key=>params.has(key));
