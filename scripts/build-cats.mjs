@@ -1,4 +1,5 @@
-import {mkdir,rm,copyFile,writeFile} from 'node:fs/promises';
+import {mkdir,rm,copyFile,writeFile,readFile} from 'node:fs/promises';
+import {createHash} from 'node:crypto';
 import {fileURLToPath} from 'node:url';
 import path from 'node:path';
 import {catsContent,portraitFiles,routeData} from './cats-content.mjs';
@@ -19,6 +20,10 @@ for(const name of ['scene.js','proof-layout.js','rules.js','logic.js','formula.j
 await copyFile(path.join(root,'public/site.css'),path.join(dist,'site.css'));
 await copyFile(path.join(root,'src/web/theme.js'),path.join(dist,'assets/theme.js'));
 await copyFile(path.join(root,'src/cats/cats.css'),path.join(dist,'cats.css'));
+// Keep the viewport script and stylesheet paired across rapid Pages releases.
+const assetHash=createHash('sha256');
+for(const file of ['assets/tableau-app.js','assets/scene.js','cats.css','site.css'])assetHash.update(await readFile(path.join(dist,file)));
+const assetVersion=assetHash.digest('hex').slice(0,12);
 await mkdir(path.join(dist,'brand'),{recursive:true});
 await copyFile(path.join(root,'public/brand/rpi-white.svg'),path.join(dist,'brand/rpi-white.svg'));
 await mkdir(path.join(dist,'portraits'),{recursive:true});
@@ -76,7 +81,7 @@ const home=`<div class="board">${resources}${adaptResources}<section class="proo
   <button type="button" id="show-tableau" aria-pressed="false">2D</button>
   <button type="button" id="show-3d" aria-pressed="true">3D</button>
  </div>
- <div id="orbit-tools"><button type="button" id="zoom-in" aria-label="Zoom in">+</button><button type="button" id="zoom-out" aria-label="Zoom out">−</button><button type="button" id="pan-view" aria-pressed="false">Pan</button><button type="button" id="reset-view">Fit</button></div>
+ <div id="orbit-tools"><button type="button" id="zoom-in" aria-label="Zoom in">+</button><button type="button" id="zoom-out" aria-label="Zoom out">−</button><button type="button" id="pan-view" aria-pressed="false" title="Toggle pan mode; turn off to rotate">Pan</button><button type="button" id="reset-view" title="Fit and restore rotation">Fit</button></div>
  <div class="tableau-help"><button type="button" id="start-tour" aria-controls="tableau-tour" aria-expanded="false">Tour</button><button type="button" data-dialog="hint-dialog" id="open-hint">Hint</button><button type="button" data-dialog="guide-dialog">Help</button></div>
 </div>
 <div class="tableau-display">
@@ -107,7 +112,7 @@ ${dialog('guide-dialog','How to read a tableau',`
 <p>Tableau layout inspired by <a href="https://www.umsu.de/trees/">Wolfgang Schwarz’s Tree Proof Generator</a>. The 3D view uses the RAIR proof explorer’s orbit controls and branch layout.</p>`)}
 ${dialog('line-dialog','Tableau line','<p id="line-text" class="math"></p><p id="line-rule"></p><div id="line-sources"></div>')}
 ${dialog('model-dialog','Countermodel','<div id="model-result"></div>')}
-</section></div><script type="module" src="./assets/tableau-app.js"></script>`;
+</section></div><script type="module" src="./assets/tableau-app.js?v=${assetVersion}"></script>`;
 
 for(const [route,label] of routes){
  const landing=route==='/';
@@ -121,7 +126,7 @@ for(const [route,label] of routes){
 <meta name="color-scheme" content="light dark"><meta name="theme-color" content="#121518">
 <meta name="description" content="${esc(description)}">
 <title>${esc(title)} | Cats Lab</title><script src="${prefix}assets/theme.js"></script>
-<link rel="stylesheet" href="${prefix}site.css"><link rel="stylesheet" href="${prefix}cats.css"></head>
+<link rel="stylesheet" href="${prefix}site.css?v=${assetVersion}"><link rel="stylesheet" href="${prefix}cats.css?v=${assetVersion}"></head>
 <body${landing?' class="landing"':''}><a class="skip" href="#main">Skip to content</a><header>
 <div class="wrap bar">
 <div class="institutional-marks"><a class="brand cats-logo" href="${prefix}" aria-label="Cats Lab home"><span>CAT<span class="catmark">S</span></span><small>LAB</small></a>

@@ -161,7 +161,7 @@ export function makeScene(host,inspect,holdCamera,{tableau=false}={}) {
     label.type='button';label.className='node-label';expr.textContent=formula;label.append(expr,deps);label.title=title;
     label.setAttribute('aria-label','Inspect '+(assumption?title:'branch '+(id+1)+': '+title));
     if(assumption){label.dataset.assumption=id;if(premise)label.dataset.premise=id;else label.dataset.hypothesis=id}
-    label.onclick=e=>{if(!e.detail||!wasDragged)inspect(id)};labelLayer.append(label);
+    label.onclick=e=>{if(!e.detail||(!tableau&&!wasDragged))inspect(id)};labelLayer.append(label);
     const n={id,formula,assumption,premise,mesh,ring,label,deps,target:new THREE.Vector3(),parent,state};
     nodes.set(id,n);return n;
   }
@@ -334,21 +334,37 @@ export function makeScene(host,inspect,holdCamera,{tableau=false}={}) {
   }
   function grab(){flight=null;holdCamera()}
   host.addEventListener('pointerdown',e=>{
-    if(!e.isPrimary||e.button!==0)return;
-    grab();wasDragged=false;dragging={id:e.pointerId,x:e.clientX,y:e.clientY,startX:e.clientX,startY:e.clientY};
-    // Capture on the label itself so a tap still selects the branch.
-    (e.target.closest('.node-label')??host).setPointerCapture(e.pointerId);
+    if(!e.isPrimary||e.button!==0||dragging)return;
+    const label=e.target.closest('.node-label');
+    grab();wasDragged=false;dragging={id:e.pointerId,x:e.clientX,y:e.clientY,startX:e.clientX,startY:e.clientY,label};
+    // Tableau labels are projected, and may move or disappear during a drag.
+    // Keep capture on the stationary viewport instead of the animated label.
+    const capture=tableau?host:label??host;
+    try{capture.setPointerCapture(e.pointerId)}catch{/* A window listener still handles the tableau gesture. */}
   });
-  host.addEventListener('pointermove',e=>{
+  const pointerTarget=tableau?window:host,gestures=new AbortController();
+  pointerTarget.addEventListener('pointermove',e=>{
     if(!dragging||dragging.id!==e.pointerId)return;
     if(!wasDragged&&Math.hypot(e.clientX-dragging.startX,e.clientY-dragging.startY)<3)return;
     wasDragged=true;
+    if(tableau&&e.cancelable)e.preventDefault();
     if(tableau&&(e.shiftKey||panMode)){panX+=(dragging.x-e.clientX)/width;panY+=(e.clientY-dragging.y)/height;}
     else{yaw+=(dragging.x-e.clientX)*.008;tilt=clamp(tilt+(e.clientY-dragging.y)*.006,minTilt,maxTilt);}
     dragging.x=e.clientX;dragging.y=e.clientY;view();schedule();
-  });
-  for(const type of ['pointerup','pointercancel','lostpointercapture'])
-    host.addEventListener(type,e=>{if(dragging?.id===e.pointerId)dragging=null});
+  },{passive:false,signal:gestures.signal});
+  pointerTarget.addEventListener('pointerup',e=>{
+    if(dragging?.id!==e.pointerId)return;
+    const {label,startX,startY}=dragging;dragging=null;
+    if(Math.hypot(e.clientX-startX,e.clientY-startY)>=3)wasDragged=true;
+    // A tap still inspects the line, even though the viewport owns capture.
+    if(tableau&&!wasDragged&&label){
+      const node=[...nodes.values()].find(n=>n.label===label);
+      if(node)inspect(node.id);
+    }
+  },{signal:gestures.signal});
+  for(const type of ['pointercancel','lostpointercapture'])
+    pointerTarget.addEventListener(type,e=>{if(dragging?.id===e.pointerId)dragging=null},{signal:gestures.signal});
+  if(tableau)window.addEventListener('blur',()=>{dragging=null},{signal:gestures.signal});
   host.addEventListener('dblclick',()=>{grab();resetView()});
   function zoomBy(factor,x=0,y=0){
     grab();const before=zoom;zoom=clamp(zoom*factor,1,Math.max(10,fitHeight/3));
@@ -371,5 +387,5 @@ export function makeScene(host,inspect,holdCamera,{tableau=false}={}) {
   themeWatch.observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
   const sizeWatch=new ResizeObserver(resize);sizeWatch.observe(host);
   applyPalette();resize();
-  return {event,begin,appendTableau,zoomBy,resize,orbit,setPanMode(value){panMode=value;},get arranging(){return !!fold},stop(){active=false;themeWatch.disconnect();sizeWatch.disconnect();cancelAnimationFrame(raf);grid.dispose();dots?.dispose();rings?.dispose();tableauMaterial?.dispose();for(const mat of dotMat.values())mat.dispose();renderer.dispose()},resetView}
+  return {event,begin,appendTableau,zoomBy,resize,orbit,setPanMode(value){panMode=value;},get arranging(){return !!fold},stop(){active=false;gestures.abort();themeWatch.disconnect();sizeWatch.disconnect();cancelAnimationFrame(raf);grid.dispose();dots?.dispose();rings?.dispose();tableauMaterial?.dispose();for(const mat of dotMat.values())mat.dispose();renderer.dispose()},resetView}
 }
