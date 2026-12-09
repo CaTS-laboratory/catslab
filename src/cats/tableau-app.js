@@ -10,18 +10,13 @@ const svg=name=>document.createElementNS('http://www.w3.org/2000/svg',name);
 const entry=$('formula'),logic=$('logic-system'),frameSelect=$('modal-frame'),picker=$('challenge');
 const stage=$('proof-stage'),scroll=$('tableau-scroll'),chart=$('tableau-chart');
 const reduce=matchMedia('(prefers-reduced-motion: reduce)');
-let engine, timer, scene, rendered3d=0, openView='2d', activeFormula, challenge, building3d=false, webglUnavailable=false;
+let engine, timer, scene, rendered3d=0, openView='3d', activeFormula, challenge, building3d=false, webglUnavailable=false;
 let savedFrame='k';
 let tour=null;
 let initializing=true;
 const tourDuration=8200;
-const formulaVerdicts={
- valid:['✓','Valid: all branches closed'],
- countermodel:['×','Invalid: countermodel found'],
- inconclusive:['?','Inconclusive: search limit reached'],
-};
 
-function describe(row){return row.rule+(row.refs.length?' · '+row.refs.join(', '):'');}
+function describe(row){return row.rule+(row.refs.length?' ('+row.refs.join(', ')+')':'');}
 function inspect(id){
  const row=engine?.state.nodes[id-1];if(!row)return;
  pauseForInspection();
@@ -67,7 +62,7 @@ function paint2d(){
  for(const row of nodes){
   const node=make('button',null,'tableau-line');node.type='button';node.dataset.kind=row.type;
   node.style.left=row.x+'px';node.style.top=row.y+'px';node.style.maxWidth=unit-14+'px';
-  node.id='tableau-line-'+row.id;node.title=row.text+' · '+describe(row);
+  node.id='tableau-line-'+row.id;node.title=row.text+'; '+describe(row);
   node.append(make('span',String(row.id),'tableau-number'),make('span',row.text,'math'),make('span',describe(row),'tableau-rule'));
   node.onclick=()=>inspect(row.id);frag.append(node);
  }
@@ -128,39 +123,35 @@ function verifiedCountermodel(result){
 }
 function updateResult(){
  const s=currentResult(),status=s?.status??'ready';
- const text={ready:'Ready',running:timer?'Building tableau':'Tableau paused',countermodel:'Countermodel found',valid:'Valid · all branches closed',inconclusive:'Inconclusive · limit reached'};
- $('status').textContent=engine&&!s?'Formula edited · run to check':text[status];
+ const text={ready:'Ready',running:timer?'Running':'Paused',countermodel:'Invalid',valid:'Valid',inconclusive:'Inconclusive'};
+ $('status').textContent=engine&&!s?'Not checked':text[status];
  $('status').dataset.verdict=status;
  $('model-details').hidden=!verifiedCountermodel(s);
- const badge=$('formula-verdict'),result=formulaVerdicts[status];
- badge.hidden=!result;
- badge.textContent=result?.[0]??'';
- badge.title=result?.[1]??'';
- if(result){badge.dataset.verdict=status;badge.setAttribute('aria-label',result[1]);}
- else{delete badge.dataset.verdict;badge.removeAttribute('aria-label');}
+
 }
 function update(){
  const s=engine?.state;
  updateResult();
- $('count').textContent=(s?.steps??0)+' '+(s?.steps===1?'rule step':'rule steps');
+ $('count').textContent=(s?.steps??0)+' '+(s?.steps===1?'step':'steps');
  $('play').textContent=timer?'Pause':s&&['valid','countermodel','inconclusive'].includes(s.status)?'Replay':s?.steps?'Resume':'Prove';
  $('step').disabled=!s||!['ready','running'].includes(s.status);
  if(openView==='2d')paint2d();else paint3d();
  queueTourAdvance();
 }
-function pause(){if(timer){clearInterval(timer);timer=null;$('play').textContent='Resume';$('status').textContent='Tableau paused';}}
+function pause(){if(timer){clearInterval(timer);timer=null;$('play').textContent='Resume';$('status').textContent='Paused';}}
 function advance(batch=1){
  try{for(let i=0;i<batch&&['ready','running'].includes(engine.state.status);i++)engine.advance();}
  catch(e){pauseForInspection();$('error').hidden=false;$('error').textContent=e.message;return;}
  if(!['ready','running'].includes(engine.state.status))pause();
  update();
 }
+function complete(){
+ try{while(['ready','running'].includes(engine.state.status))engine.advance();}
+ catch(e){$('error').hidden=false;$('error').textContent=e.message;return;}
+ update();
+}
 function play(){
- if(reduce.matches){
-  try{while(['ready','running'].includes(engine.state.status))engine.advance();}
-  catch(e){$('error').hidden=false;$('error').textContent=e.message;return;}
-  update();return;
- }
+ if(reduce.matches){complete();return;}
  timer=setInterval(()=>advance(engine.state.steps<12?1:engine.state.steps<64?4:12),145);advance();
 }
 function share(){
@@ -215,7 +206,7 @@ function updateChoices(id,custom,run=!reduce.matches){
 }
 
 function updateTourButton(){
- $('tour-auto').textContent=tour?.auto?'Pause tour':'Resume tour';
+ $('tour-auto').textContent=tour?.auto?'Pause':'Auto';
  $('tour-auto').setAttribute('aria-pressed',String(Boolean(tour?.auto)));
 }
 function tourNote(text){
@@ -227,7 +218,7 @@ function suspendTourClock(){
  cancelAnimationFrame(tour.clock);
  tour.clock=null;tour.lastTime=null;
 }
-function pauseTour(){if(tour?.auto){tour.auto=false;suspendTourClock();updateTourButton();tourNote('Tour paused');}}
+function pauseTour(){if(tour?.auto){tour.auto=false;suspendTourClock();updateTourButton();tourNote('Paused');}}
 function pauseForInspection(){pause();pauseTour();}
 function holdTourCamera(){
  pauseForInspection();
@@ -235,7 +226,7 @@ function holdTourCamera(){
 }
 function queueTourAdvance(){
  if(!tour?.auto||tour.clock!==null||!engine||document.hidden||building3d)return;
- if(['ready','running'].includes(engine.state.status)){tourNote('Building tableau');return;}
+ if(['ready','running'].includes(engine.state.status)){tourNote('Running');return;}
  tour.clock=requestAnimationFrame(tickTour);
 }
 function tickTour(now){
@@ -245,9 +236,8 @@ function tickTour(now){
  if(tour.lastTime!==null)tour.elapsed+=Math.min(now-tour.lastTime,120);
  tour.lastTime=now;
  const phase=Math.min(tour.elapsed/tourDuration,1);
- if(scene&&openView==='3d'&&!reduce.matches&&engine.state.status!=='inconclusive')scene.orbit(phase);
  if(phase===1){moveTour(1);return;}
- tourNote('Next challenge in '+Math.ceil((tourDuration-tour.elapsed)/1000)+' s');
+ tourNote('Next in '+Math.ceil((tourDuration-tour.elapsed)/1000)+' s');
  tour.clock=requestAnimationFrame(tickTour);
 }
 function moveTour(direction){
@@ -260,10 +250,8 @@ function moveTour(direction){
 function showTourStop({stop,number}){
  suspendTourClock();
  tour.elapsed=0;
- $('tour-progress').textContent=[
-  'Stop '+number+' of '+tourStops.length,systems[stop.system].label.split(' · ')[0],
-  stop.frame==='none'?null:frames[stop.frame].label.split(' · ')[0],
- ].filter(Boolean).join(' · ');
+ $('tour-progress').textContent=number+' / '+tourStops.length+' ('+
+  [systems[stop.system].label.split(' (')[0],stop.frame==='none'?null:frames[stop.frame].label.split(' (')[0]].filter(Boolean).join(', ')+')';
  logic.value=stop.system;savedFrame=stop.frame;
  const {system,frame}=populateChoices();
  const next=availableChallenges(system,frame).find(c=>c.id===stop.id);
@@ -271,14 +259,14 @@ function showTourStop({stop,number}){
  $('tour-text').textContent=next.prompt;
  $('tour-back').disabled=tour.cursor===0;
  selectChallenge(next,false);
- tourNote(tour.auto?'Building tableau':'Tour paused');
- if(engine)play();
+ tourNote(tour.auto?'Running':'');
+ if(engine)complete();
 }
 function startTour({focus=true}={}){
  const error=$('error');
  const before={engine,challenge,activeFormula,savedFrame,logic:logic.value,input:entry.value,view:openView,
   scrollLeft:scroll.scrollLeft,scrollTop:scroll.scrollTop,error:error.hidden?'':error.textContent,playing:Boolean(timer)};
- tour={cursor:-1,history:[],draw:tourRotation(),auto:true,before,clock:null,elapsed:0,lastTime:null};
+ tour={cursor:-1,history:[],draw:tourRotation(),auto:false,before,clock:null,elapsed:0,lastTime:null};
  $('tableau-tour').hidden=false;$('start-tour').setAttribute('aria-expanded','true');
  $('start-tour').textContent='End tour';updateTourButton();
  moveTour(1);
@@ -291,7 +279,7 @@ function stopTour(){
  const before=tour.before;
  tour=null;engine=before.engine;challenge=before.challenge;activeFormula=before.activeFormula;
  savedFrame=before.savedFrame;logic.value=before.logic;entry.value=before.input;
- $('tableau-tour').hidden=true;$('start-tour').setAttribute('aria-expanded','false');$('start-tour').textContent='Take a tour';
+ $('tableau-tour').hidden=true;$('start-tour').setAttribute('aria-expanded','false');$('start-tour').textContent='Tour';
  populateChoices();picker.value=challenge?.id??'';updateHint(challenge);
  $('error').textContent=before.error;$('error').hidden=!before.error;
  if(scene){scene.begin([]);rendered3d=0;}
@@ -345,11 +333,10 @@ $('pan-view').onclick=()=>{
 };
 $('reset-view').onclick=()=>{holdTourCamera();scene?.resetView();};$('zoom-in').onclick=()=>scene?.zoomBy(1.25);$('zoom-out').onclick=()=>scene?.zoomBy(.8);
 const params=new URL(location.href).searchParams;
-const desktop=matchMedia('(min-width: 741px) and (hover: hover) and (pointer: fine)').matches;
-const tourOnLoad=desktop&&!reduce.matches&&!['challenge','formula','logic','frame'].some(key=>params.has(key));
 if(Object.hasOwn(systems,params.get('logic')))logic.value=params.get('logic');
 if(Object.hasOwn(frames,params.get('frame')))savedFrame=params.get('frame');
-updateChoices(params.get('challenge'),params.get('formula'),!tourOnLoad&&!reduce.matches);
+updateChoices(params.get('challenge'),params.get('formula'),false);
+// The first proof is a static 3D result. Playback and tours require a user action.
+if(engine&&!params.get('formula'))complete();
 initializing=false;
 void switchView('3d');
-if(tourOnLoad)startTour({focus:false});

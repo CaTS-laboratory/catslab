@@ -35,7 +35,7 @@ export function startTableau(input,{system='classical',frame='k',maxSteps=1600,m
  const state={nodes,status:'ready',steps:0,closed:0,limited:0,modal,relevant,model:null};
  const sign=(c,m)=>two?(m===Y?'T':'F'):({[Y]:'+'+c,[N]:'−'+c,[U]:'?'+c,[N|U]:'≠+'+c,[D]:c+' defined'})[m];
  function record(b,data,rule,refs=[]){
-  const text=data.type==='formula'?(modal||relevant?world(data.w)+' · ':'')+sign(data.c,data.m)+' '+formatFormula(data.f)
+  const text=data.type==='formula'?(modal||relevant?world(data.w)+': ':'')+sign(data.c,data.m)+' '+formatFormula(data.f)
    :data.type==='edge'?'R('+data.ws.map(world).join(', ')+')'
    :data.type==='star'?world(data.w)+'* = '+world(data.v):data.text;
   const row={...data,text,id:nodes.length+1,parent:b.tip,rule,refs};
