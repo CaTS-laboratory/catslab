@@ -93,7 +93,7 @@ export function makeScene(host,inspect,holdCamera,{tableau=false}={}) {
       gridScale=Math.max(.65,(tree.width+8)/gridLength);
       grid.position.y=floor;grid.scale.setScalar(gridScale);
       for(const n of nodes.values()){
-        const {x,y,z}=tree.positions.get(n.id);n.target.set(x,y,z);
+        const {x,y,z}=tree.positions.get(n.id);n.target.set(x,y,z);n.mesh.position.copy(n.target);
       }
       view();schedule();return;
     }
@@ -188,7 +188,7 @@ export function makeScene(host,inspect,holdCamera,{tableau=false}={}) {
       const parent=nodes.get(row.parent),slot={id:row.id,kids:[]};
       slots.set(row.id,slot);
       if(parent)slots.get(row.parent).kids.push(slot);else tableauRoot=slot;
-      const n=addNode(row.id,row.id+' · '+row.text,false,row.text+' · '+row.rule,parent);
+      const n=addNode(row.id,row.id+'. '+row.text,false,row.text+'; '+row.rule,parent);
       n.label.setAttribute('aria-label','Inspect tableau line '+row.id+': '+row.text);
       n.state=row.type==='closed'?'close':row.type==='limit'?'fail':row.type==='open'?'hypothesis':'open';
       if(parent)edges.set(row.id,{source:parent,target:n});
