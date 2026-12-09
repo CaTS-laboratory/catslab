@@ -100,7 +100,7 @@ ${dialog('hint-dialog','Challenge hint','<p id="challenge-prompt"></p><p id="cha
 ${dialog('guide-dialog','How to read a tableau',`
 <p>The prover assumes every premise and tests whether the conclusion can fail. Each rule adds formulas below the current branch or splits it into alternatives. Click a line in either view to see its rule and source lines.</p>
 <p>A branch closes (×) when its signs conflict. If all branches close, the argument is valid. An open branch (○) gives a countermodel. A step or world limit leaves the result inconclusive.</p>
-<p>Choose <strong>Tour</strong> to browse the challenges. Use Back and Next, or Auto to advance automatically. The camera stays still unless you move it. Drag to rotate; Shift-drag or Pan to move; scroll or use + and − to zoom.</p>
+<p>The tour starts on desktop and can be opened elsewhere with <strong>Tour</strong>. Pause the camera to inspect a proof, or move between examples with Back and Next. Drag to rotate; Shift-drag or Pan to move; scroll or use + and − to zoom.</p>
 <p><strong>Classical and relevant B:</strong> T means true and F means false. <strong>LP, FDE, and AC:</strong> +t and +f mark truth and falsity support; −t and −f mark their absence. AC also permits an undefined coordinate (?t or ?f).</p>
 <p>In modal logic, R(w0, w1) means w1 is accessible from w0. Basic relevance logic B uses ternary links and a Routley star. AC uses analytic containment between two formulas. The prover handles propositional formulas and their supported modal extensions.</p>
 <p>Use <code>p, ¬p ⊨ q</code> for an inference. ASCII alternatives include <code>!</code>, <code>&amp;</code>, <code>|</code>, <code>-&gt;</code>, <code>|-</code>, <code>[]</code>, and <code>&lt;&gt;</code>.</p>
