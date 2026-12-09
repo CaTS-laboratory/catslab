@@ -93,7 +93,7 @@ export function makeScene(host,inspect,holdCamera,{tableau=false}={}) {
       gridScale=Math.max(.65,(tree.width+8)/gridLength);
       grid.position.y=floor;grid.scale.setScalar(gridScale);
       for(const n of nodes.values()){
-        const {x,y,z}=tree.positions.get(n.id);n.target.set(x,y,z);n.mesh.position.copy(n.target);
+        const {x,y,z}=tree.positions.get(n.id);n.target.set(x,y,z);
       }
       view();schedule();return;
     }

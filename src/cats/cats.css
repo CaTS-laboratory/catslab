@@ -6,15 +6,11 @@
 
 .tableau-panel{
  --tableau-control:var(--paper);--tableau-line:var(--rule);--tableau-muted:var(--muted);--tableau-wire:#81898e;
- --tableau-valid:var(--ink);--tableau-open:var(--ink);--tableau-error:#ffc0a9;
- --proof-grid:#60676b;--proof-grid-axis:#81898e;--proof-grid-opacity:.25;--proof-fog:#121518;--proof-fog-density:.008;
- --proof-open:#a4abb0;--proof-hypothesis:#a4abb0;--proof-close:#f2f3f1;--proof-fail:#a4abb0;
+ --tableau-valid:#a9f1d5;--tableau-open:#ffcf94;--tableau-error:#ffc0a9;--tableau-graph-wire:#84a7a6;
  background:var(--paper);color:var(--ink);border-color:var(--rule);
 }
 [data-theme=light] .tableau-panel{
- --tableau-wire:#929aa2;--tableau-error:#a72724;
- --proof-grid:#a5aab0;--proof-grid-axis:#828a92;--proof-grid-opacity:.24;--proof-fog:#fff;--proof-fog-density:.006;
- --proof-open:#81878d;--proof-hypothesis:#81878d;--proof-close:#26313a;--proof-fail:#81878d;
+ --tableau-wire:#929aa2;--tableau-valid:#00604b;--tableau-open:#774400;--tableau-error:#a72724;--tableau-graph-wire:#75879f;
  background:var(--paper);color:var(--ink);border-color:var(--rule);
 }
 @media screen{
@@ -66,7 +62,7 @@
 #tableau-scroll{min-width:0;min-height:0;overflow:auto;overscroll-behavior:contain;display:grid;justify-items:safe center;align-items:start;background:var(--paper);color:var(--ink)}
 #tableau-chart{position:relative}
 #tableau-chart svg{position:absolute;width:100%;height:100%;pointer-events:none;overflow:visible}
-#tableau-chart svg path,.tableau-orbit-edge{stroke:var(--tableau-wire);stroke-width:1.3;fill:none}
+#tableau-chart svg path,.tableau-orbit-edge{stroke:var(--tableau-graph-wire);stroke-width:1.3;fill:none}
 .tableau-line{
  position:absolute;transform:translateX(-50%);display:flex;align-items:center;justify-content:center;gap:.45rem;
  min-height:27px;width:max-content;padding:.1rem .3rem;background:var(--paper);color:var(--ink);
@@ -81,10 +77,10 @@
 .tableau-line:is([data-kind=open],[data-kind=limit]) .math{color:var(--tableau-open);font-weight:700}
 #count{margin-left:auto}
 .landing .tableau-display #proof-stage{width:100%;height:100%;min-height:0;overflow:clip;touch-action:none}
-.tableau-panel #proof-stage{background:var(--paper)}
-.tableau-panel #proof-stage .node-label{max-width:min(80%,20rem);color:var(--ink);background:var(--paper);text-shadow:none;border-radius:0;font-size:.9rem}
-.tableau-panel #proof-stage .node-label:hover{outline:1px solid var(--tableau-wire)}
+#proof-stage .node-label{max-width:min(80%,20rem)}
 #proof-stage .node-label>span{display:block;overflow:hidden;text-overflow:ellipsis}
+#proof-stage .node-label[data-state=hypothesis]{color:var(--tableau-open)}
+#proof-stage .node-label[data-state=close]{color:var(--tableau-valid)}
 .cats-dialog-body{padding:.85rem 1.25rem 1rem;line-height:1.5}
 .cats-dialog-body p+p{margin-top:.65rem}
 #line-sources{margin-top:.65rem}

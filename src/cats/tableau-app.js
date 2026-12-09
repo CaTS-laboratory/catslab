@@ -236,6 +236,7 @@ function tickTour(now){
  if(tour.lastTime!==null)tour.elapsed+=Math.min(now-tour.lastTime,120);
  tour.lastTime=now;
  const phase=Math.min(tour.elapsed/tourDuration,1);
+ if(scene&&openView==='3d'&&!reduce.matches&&engine.state.status!=='inconclusive')scene.orbit(phase);
  if(phase===1){moveTour(1);return;}
  tourNote('Next in '+Math.ceil((tourDuration-tour.elapsed)/1000)+' s');
  tour.clock=requestAnimationFrame(tickTour);
@@ -259,14 +260,14 @@ function showTourStop({stop,number}){
  $('tour-text').textContent=next.prompt;
  $('tour-back').disabled=tour.cursor===0;
  selectChallenge(next,false);
- tourNote(tour.auto?'Running':'');
- if(engine)complete();
+ tourNote(tour.auto?'Running':'Paused');
+ if(engine)play();
 }
 function startTour({focus=true}={}){
  const error=$('error');
  const before={engine,challenge,activeFormula,savedFrame,logic:logic.value,input:entry.value,view:openView,
   scrollLeft:scroll.scrollLeft,scrollTop:scroll.scrollTop,error:error.hidden?'':error.textContent,playing:Boolean(timer)};
- tour={cursor:-1,history:[],draw:tourRotation(),auto:false,before,clock:null,elapsed:0,lastTime:null};
+ tour={cursor:-1,history:[],draw:tourRotation(),auto:true,before,clock:null,elapsed:0,lastTime:null};
  $('tableau-tour').hidden=false;$('start-tour').setAttribute('aria-expanded','true');
  $('start-tour').textContent='End tour';updateTourButton();
  moveTour(1);
@@ -333,10 +334,11 @@ $('pan-view').onclick=()=>{
 };
 $('reset-view').onclick=()=>{holdTourCamera();scene?.resetView();};$('zoom-in').onclick=()=>scene?.zoomBy(1.25);$('zoom-out').onclick=()=>scene?.zoomBy(.8);
 const params=new URL(location.href).searchParams;
+const desktop=matchMedia('(min-width: 741px) and (hover: hover) and (pointer: fine)').matches;
+const tourOnLoad=desktop&&!reduce.matches&&!['challenge','formula','logic','frame'].some(key=>params.has(key));
 if(Object.hasOwn(systems,params.get('logic')))logic.value=params.get('logic');
 if(Object.hasOwn(frames,params.get('frame')))savedFrame=params.get('frame');
-updateChoices(params.get('challenge'),params.get('formula'),false);
-// The first proof is a static 3D result. Playback and tours require a user action.
-if(engine&&!params.get('formula'))complete();
+updateChoices(params.get('challenge'),params.get('formula'),!tourOnLoad&&!reduce.matches);
 initializing=false;
 void switchView('3d');
+if(tourOnLoad)startTour({focus:false});
